@@ -2,7 +2,7 @@
 
 ## 記事
 * Jan. 2021
-[[NUTSでカスタムJVPを用いる (NumPyro > 0.5.0)]]
+[[NUTSでカスタムJVPを用いる]]　 (NumPyro > 0.5.0)
 
 ## News
 * Jan. 2021
