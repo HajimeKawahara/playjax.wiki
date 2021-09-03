@@ -5,6 +5,10 @@
 [[NUTSでカスタムJVPを用いる]]　 (NumPyro > 0.5.0)
 
 ## News
+
+* July. 2021
+[[Numpyro 0.7.0 リリースされる]]
+
 * May. 2021
 [[Numpyro 0.6.0 リリースされる]]
 
