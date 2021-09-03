@@ -1,0 +1,1 @@
+https://github.com/pyro-ppl/numpyro/releases/tag/0.7.0
